@@ -302,5 +302,6 @@ function FindProxyForURL(url, host) {
   if (host === "acousticbrainz.org" || shExpMatch(host, "*.acousticbrainz.org")) return PROXY_CONN();
   if (host === "brainz.org" || shExpMatch(host, "*.brainz.org")) return PROXY_CONN();
   if (host === "musicbrainzpicard.live" || shExpMatch(host, "*.musicbrainzpicard.live")) return PROXY_CONN();
+  if (host === "statics.moonshot.cn") return PROXY_CONN();
   return DIRECT_CONN();
 }

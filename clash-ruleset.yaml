@@ -286,3 +286,4 @@ payload:
 - DOMAIN-SUFFIX,acousticbrainz.org,Proxy
 - DOMAIN-SUFFIX,brainz.org,Proxy
 - DOMAIN-SUFFIX,musicbrainzpicard.live,Proxy
+- DOMAIN,statics.moonshot.cn,Proxy
