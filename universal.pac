@@ -98,6 +98,9 @@ function FindProxyForURL(url, host) {
   if (host === "hostbrr.com" || shExpMatch(host, "*.hostbrr.com")) return PROXY_CONN();
   if (host === "virustotal.com" || shExpMatch(host, "*.virustotal.com")) return PROXY_CONN();
   if (host === "elevenlabs.io" || shExpMatch(host, "*.elevenlabs.io")) return PROXY_CONN();
+  if (host === "gemini.google.com") return PROXY_CONN();
+  if (host === "geminiweb-pa.clients.google.com") return PROXY_CONN();
+  if (host === "geminiweb-pa.clients6.google.com") return PROXY_CONN();
   if (host === "play.google.com" || shExpMatch(host, "*.play.google.com")) return PROXY_CONN();
   if (host === "accounts.google.com" || shExpMatch(host, "*.accounts.google.com")) return PROXY_CONN();
   if (host === "googleapis.com" || shExpMatch(host, "*.googleapis.com")) return PROXY_CONN();
