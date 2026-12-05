@@ -286,4 +286,3 @@ DOMAIN-SUFFIX,musicbrainzpicard.live
 DOMAIN,statics.moonshot.cn
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,95.161.64.0/20,no-resolve
-DOMAIN,example.com
