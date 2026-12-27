@@ -116,6 +116,7 @@ rules:
 
   # HostBrr hosting and billing (direct path stalls from home ISP)
   - DOMAIN-SUFFIX,hostbrr.com,STABLE
+  - DOMAIN-SUFFIX,jezahost.com,STABLE
 
   # Preserve existing stable provider rule during regeneration
   - DOMAIN-SUFFIX,virustotal.com,STABLE

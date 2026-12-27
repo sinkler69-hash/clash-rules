@@ -42,6 +42,7 @@ payload:
 - DOMAIN-SUFFIX,grok.com
 - DOMAIN-SUFFIX,extravm.com
 - DOMAIN-SUFFIX,hostbrr.com
+- DOMAIN-SUFFIX,jezahost.com
 - DOMAIN-SUFFIX,virustotal.com
 - DOMAIN,gemini.google.com
 - DOMAIN,geminiweb-pa.clients.google.com
